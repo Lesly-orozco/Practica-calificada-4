@@ -1,0 +1,17 @@
+CORRELACION DE PEARSON
+
+Registros recibidos: 11 
+Registros analizados: 10 
+Registro excluido: E11 
+
+N: 10 
+Coeficiente r: 0.9405645 
+Valor p: 5.079776e-05 
+Intervalo de confianza del 95%:
+[1] 0.7624850 0.9861743
+attr(,"conf.level")
+[1] 0.95
+
+Decision estadistica:
+Se rechaza la hipotesis nula.
+Existe evidencia de asociacion lineal significativa.
